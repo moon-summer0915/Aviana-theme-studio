@@ -1,5 +1,5 @@
 {
-  "display_name": "视觉工坊",
+  "display_name": "Aviana的视觉工坊",
   "loading_order": 99,
   "requires": [],
   "optional": [],
@@ -7,6 +7,6 @@
   "css": "style.css",
   "author": "Aviana",
   "version": "1.0.0",
-  "homePage": "https://github.com/your-name/theme-studio",
+  "homePage": "https://github.com/moon-summer0915/Aviana-theme-studio",
   "auto_update": true
 }
